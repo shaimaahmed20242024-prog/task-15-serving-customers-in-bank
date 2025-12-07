@@ -1,0 +1,31 @@
+.served-customer ul li {
+    background-color: #CCF5CC;
+}
+
+.served-customer ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0px;
+    width: 10px;
+    height: 100%;
+    background-color: #458819;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.wainting-list ul li {
+    background-color: #e6f0ff;
+}
+
+.wainting-list ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0px;
+    width: 10px;
+    height: 100%;
+    background-color: #007bff;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
